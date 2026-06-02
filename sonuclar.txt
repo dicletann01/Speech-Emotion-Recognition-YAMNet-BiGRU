@@ -1,0 +1,18 @@
+BIL216 FAZ 3 SONUCLARI
+==================================================
+Test Accuracy  : 90.36%
+Toplam Örnek   : 2800 (augmentation ile)
+Orijinal Dosya : 560
+Model          : YAMNet + BiGRU x2 + MFCC + Delta + Delta2 + Chroma + Spectral Features + Class Weighting
+
+              precision    recall  f1-score   support
+
+       angry       0.92      0.85      0.88       106
+       happy       0.89      0.91      0.90       139
+     neutral       0.92      0.92      0.92       172
+         sad       0.87      0.94      0.90        85
+   surprised       0.93      0.90      0.91        58
+
+    accuracy                           0.90       560
+   macro avg       0.90      0.90      0.90       560
+weighted avg       0.90      0.90      0.90       560
